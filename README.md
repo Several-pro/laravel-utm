@@ -113,7 +113,7 @@ composer test
 
 ## Credits
 
-Built and maintained by [Several](https://several.pro/?utm_source=github&utm_medium=referral&utm_campaign=laravel-utm), a digital agency in Barcelona that designs and builds custom websites and web apps with Laravel and grows them with SEO and Google Ads.
+Built and maintained by [Several](https://several.pro/), a digital agency in Barcelona that designs and builds custom websites and web apps with Laravel and grows them with SEO and Google Ads.
 
 ## License
 
